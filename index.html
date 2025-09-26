@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mijn Budgetbeheer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mijn Budgetbeheer</h1>
+
+    <section>
+        <h2>Inkomen</h2>
+        <div id="inkomenContainer"></div>
+        <button onclick="addPost('inkomen')">Post toevoegen</button>
+    </section>
+
+    <section>
+        <h2>Vaste Lasten</h2>
+        <div id="vasteContainer"></div>
+        <button onclick="addPost('vaste')">Post toevoegen</button>
+    </section>
+
+    <section>
+        <h2>Reserveringen</h2>
+        <div id="reserveringContainer"></div>
+        <button onclick="addPost('reservering')">Post toevoegen</button>
+    </section>
+
+    <section>
+        <h2>Leefgeld</h2>
+        <p id="leefgeld">€ 0,00</p>
+    </section>
+
+    <canvas id="budgetChart" width="400" height="400"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
